@@ -27,6 +27,7 @@
    If not, see <https://www.gnu.org/licenses/>.
 
 :lang: en
+:title: Human Instrumentality Project static data authors
 
 ====================================================================================================================================
 Human Instrumentality Project static data authors
