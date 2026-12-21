@@ -85,11 +85,9 @@ build-html:
 	  $(MD_FILES) \
 	  $(RST_FILES) \
 	  *".html" \
-	  *".ico" \
-	  *".icns" \
 	  *".jpg" \
-	  *".png" \
 	  *".tags" \
+	  *".svg" \
 	  *".xcf" \
 	  "$(BUILD_DIR)"; \
 	for _file in *"tags.html"; do \
@@ -235,10 +233,8 @@ build-gh-pages:
 	  add \
 	    "COPYING" \
 	    *".html" \
-	    *".ico" \
-	    *".icns" \
 	    *".jpg" \
-	    *".png" \
+	    *".svg" \
 	    *".xcf"; \
 	git \
  	  commit \
